@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/inter";
+
+:root {
+  font-family: "Inter Variable", Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #f4f4f5;
+  background: #101114;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.story-card {
+  animation: card-arrive 240ms ease-out both;
+}
+
+@keyframes card-arrive {
+  from {
+    opacity: 0;
+    translate: 0 0.5rem;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+.story-progress {
+  appearance: none;
+  border: 0;
+  background: rgb(255 255 255 / 10%);
+}
+
+.story-progress::-webkit-progress-bar {
+  border-radius: 999px;
+  background: rgb(255 255 255 / 10%);
+}
+
+.story-progress::-webkit-progress-value {
+  border-radius: 999px;
+  background: #bef264;
+  transition: width 180ms ease-out;
+}
+
+.story-progress::-moz-progress-bar {
+  border-radius: 999px;
+  background: #bef264;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .story-card {
+    animation: none;
+  }
+
+  .story-progress::-webkit-progress-value {
+    transition: none;
+  }
+}

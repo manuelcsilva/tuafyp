@@ -1,0 +1,50 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+secrets/
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+.tmp/
+.cache/
+.vite/
+.turbo/
+
+# Generated analysis and test artifacts
+graphify-out/
+src/graphify-out/
+playwright-report/
+test-results/
+
+# Personal TikTok exports and original tutorial screenshots stay local
+exemplo/
+assets/tutorial/
+TikTok_Data_*.zip
+user_data_tiktok.json
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Lockfiles from package managers this project does not use
+package-lock.json
+yarn.lock
+bun.lockb

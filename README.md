@@ -59,7 +59,7 @@ As estatísticas adicionais agrupam as visualizações por dia, mês e hora loca
 
 A música é uma faixa ambiente original sintetizada no browser com Web Audio depois de a pessoa carregar no botão de música. Não há ficheiro de áudio nem pedido de rede; o botão desliga a faixa.
 
-Antes de publicar, troca o placeholder `https://teu-dominio.pt` em `src/config/site.ts` pelo domínio público. Esse valor alimenta o URL do resumo PNG, o canonical e os dados estruturados WebSite.
+O URL público está definido em `src/config/site.ts`. Atualiza-o se ligares um domínio próprio; o valor alimenta o URL do resumo PNG, o canonical e os dados estruturados WebSite.
 
 ## Pesquisa Google
 
